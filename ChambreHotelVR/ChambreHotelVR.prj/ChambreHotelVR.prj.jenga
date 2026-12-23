@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+
+# ChambreHotelVR.prj - Jenga Project (inclus dans le workspace via include())
+
+from Jenga import *
+
+with project("ChambreHotelVR.prj"):
+    consoleapp()
+    language("C++")
+    cppdialect("C++17")
+    location(".")
+    files(["src/**.cpp", "include/**.hpp"])
+    usenkwindowkit()
+    usenkrhikit()
+    usenkrenderer()
